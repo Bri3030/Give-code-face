@@ -1,17 +1,6 @@
 #Grade Checker
 
-
-
-
-
-
-
-
-
-
-
-
-#This part of the progranm first allows the user to input the grades of their different courses ad then the program tells the user their grade and also whether they have passed or failed the course. 
+#This part of the program first allows the user to input the grades of their different courses ad then the program tells the user their grade and also whether they have passed or failed the course. 
 
 course1_score=float(input('Enter your score for this first course: ' ))
 if course1_score>=80:
@@ -46,6 +35,7 @@ elif course3_score>=50:
     print('You got a D in this course!')
 else:
     print('You did not pass this course.')
+    
 #This part of the code provides the average score for the courses and it doe sthat by additon them and diving by three and it also tells the user whether they have passed or failed based on theor average.
 
 Average_score=(course1_score+course2_score+course3_score)/3
