@@ -1,9 +1,9 @@
-AI USAGE
+# AI USAGE
 
 AI platform used: Bolt.new
 
 
-Prompt : Creating a Website
+# Prompt : Creating a Website
 I have created a Python program, and I want you to turn it into a simple, functional, mobile-friendly website.
 Please follow these instructions:
 Recreate the functionality of my Python program as a web application.
