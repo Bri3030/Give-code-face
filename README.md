@@ -1,4 +1,11 @@
 # Give-code-face
+Name :Brianna Michelle Acquah
+
+Cohort : CS111D
+
+Brief:Takes scores for three courses, prints each letter grade and pass or fail,then prints the average and an overall verdict
+
+
 Grade Checker
 https://bolt.new/p/73486361
 
